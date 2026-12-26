@@ -49,7 +49,7 @@ Taqwim-Al-3milin هو مشروع واجهة مستخدم بسيطة لإدارة
    - يتم تشغيل GitHub Actions تلقائيًا.
    - تُحدّث البيانات في `logIn.json` بناءً على التغيير.
 4. لعرض الواجهة الرئيسية لمساعد التقويم الذكي مباشرةً، استخدم الرابط التالي:  
-    [فتح الواجهة الآن](https://raw.githack.com/Alostoura-Official/Taqwim-Al-3milin/refs/heads/main/Smart%20Calendar%20Assistant/index.html)
+    [فتح الواجهة الآن](https://alostoura-official.github.io/Taqwim-Al-3milin/)
 ## 🤖 GitHub Actions
 
 يحتوي المشروع على إجراءين (Workflows) ضمن `.github/workflows/`:
